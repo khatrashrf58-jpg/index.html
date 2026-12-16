@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#081321">
+<title>أشرف | BIS Portfolio</title>
+<style>
+:root{--bg:#07111f;--panel:#0d1b2d;--panel2:#102238;--gold:#d8b56d;--gold2:#f0d99e;--text:#edf2f8;--muted:#9aabc0;--line:rgba(216,181,109,.2)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#142b43 0,transparent 38%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(7,17,31,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:2px;color:var(--gold);font-size:22px}.links{display:flex;gap:22px;color:var(--muted);font-size:14px}.links a:hover{color:var(--gold)}
+.hero{min-height:590px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px;padding:75px 0}
+.eyebrow{color:var(--gold);font-size:13px;letter-spacing:2px;font-weight:bold}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.2;margin:18px 0}.hero h1 span{color:var(--gold)}.lead{color:var(--muted);font-size:18px;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 22px;border-radius:9px;border:1px solid var(--gold);font-weight:bold;transition:.2s}.btn.primary{background:var(--gold);color:#101827}.btn:hover{transform:translateY(-3px);box-shadow:0 8px 25px #0005}
+.profile-card{background:linear-gradient(145deg,#142941,#0b1727);border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:0 25px 70px #0005;position:relative;overflow:hidden}.profile-card:before{content:"";position:absolute;width:190px;height:190px;border:1px solid #d8b56d33;border-radius:50%;left:-65px;top:-65px}.monogram{width:100px;height:100px;border:1px solid var(--gold);border-radius:24px;display:grid;place-items:center;color:var(--gold);font-size:34px;font-weight:900;margin-bottom:22px;background:#d8b56d0c}.profile-card h2{margin:0;font-size:25px}.profile-card p{color:var(--muted);margin:5px 0 20px}.statrow{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:#ffffff08;border:1px solid #ffffff12;padding:13px;border-radius:12px}.stat b{display:block;color:var(--gold);font-size:17px}.stat small{color:var(--muted)}
+section{padding:72px 0}.section-head{margin-bottom:30px}.section-head small{color:var(--gold);letter-spacing:2px}.section-head h2{font-size:32px;margin:5px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(150deg,var(--panel),#0a1726);border:1px solid var(--line);border-radius:16px;padding:24px;min-height:190px}.icon{font-size:25px;color:var(--gold)}.card h3{margin:10px 0 5px}.card p{color:var(--muted);font-size:14px;margin:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}.aboutbox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}.aboutbox p{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.tag{border:1px solid #d8b56d55;color:var(--gold2);padding:6px 12px;border-radius:30px;font-size:13px}
+.project{background:linear-gradient(120deg,#132941,#0b1727);border:1px solid var(--line);border-radius:20px;padding:30px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}.project h3{font-size:25px;margin:5px 0}.project p{color:var(--muted);max-width:720px}.project-mark{font-size:35px;color:var(--gold);font-weight:900;border:1px solid var(--line);border-radius:16px;padding:20px}
+.timeline{border-right:2px solid var(--line);padding-right:22px}.step{position:relative;margin:0 0 22px}.step:before{content:"";position:absolute;right:-29px;top:10px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px #d8b56d20}.step b{display:block}.step span{color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);text-align:center;font-size:13px}
+@media(max-width:760px){.links{gap:11px;font-size:12px}.hero{grid-template-columns:1fr;padding:55px 0;gap:30px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.project{grid-template-columns:1fr}.project-mark{width:max-content}.section-head h2{font-size:27px}}
+@media(max-width:420px){nav{height:auto;min-height:68px;align-items:flex-start;padding:14px 0;flex-direction:column}.links{flex-wrap:wrap}.hero h1{font-size:40px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#home">ARK<span style="color:#edf2f8">.</span></a><div class="links"><a href="#about">من أنا</a><a href="#study">دراستي</a><a href="#projects">مشاريعي</a><a href="#journey">رحلتي</a></div></nav></div></header>
+<main class="wrap">
+<section class="hero" id="home">
+<div><div class="eyebrow">PERSONAL PORTFOLIO · BIS STUDENT</div><h1>أنا أشرف،<br><span>أبني مستقبلي بالتقنية.</span></h1><p class="lead">طالب نظم معلومات الأعمال (BIS)، مهتم بالبرمجة وتحليل البيانات والذكاء الاصطناعي. أتعلم كيف أحوّل الأفكار إلى أنظمة وحلول عملية تساعد الشركات على اتخاذ قرارات أفضل.</p><div class="actions"><a class="btn primary" href="#projects">استكشف مشاريعي</a><a class="btn" href="#about">اعرف عني</a></div></div>
+<div class="profile-card"><div class="monogram">A<span style="color:#edf2f8">RK</span></div><h2>أشرف رضا</h2><p>Business Information Systems Student</p><div class="statrow"><div class="stat"><b>BIS</b><small>مجال الدراسة</small></div><div class="stat"><b>AI + BI</b><small>مجالات الاهتمام</small></div><div class="stat"><b>Building</b><small>عقلية التعلّم</small></div><div class="stat"><b>ARK</b><small>هوية مشاريعي</small></div></div></div>
+</section>
+<section id="about"><div class="section-head"><small>01 / ABOUT ME</small><h2>من أنا؟</h2><p>مش مجرد طالب بيذاكر مواد؛ أنا في بداية طريق بناء مهارات حقيقية.</p></div><div class="about"><div class="aboutbox"><h3>رؤيتي</h3><p>هدفي أجمع بين فهم بيئة الأعمال واستخدام التكنولوجيا. أؤمن إن قيمة المبرمج مش في كتابة الكود بس، لكن في فهم المشكلة وتصميم حل مفيد وقابل للتطوير.</p></div><div class="aboutbox"><h3>الطريقة اللي بتعلم بيها</h3><p>أبدأ بفهم الأساسيات، وبعدها أطبّق بمشاريع صغيرة، وأطوّرها خطوة بخطوة. أركز على بناء معرض أعمال يوضح تطوري بدل الاكتفاء بالكلام عن المهارات.</p><div class="tags"><span class="tag">التعلّم المستمر</span><span class="tag">حل المشكلات</span><span class="tag">التفكير التحليلي</span><span class="tag">بناء المشاريع</span></div></div></div></section>
+<section id="study"><div class="section-head"><small>02 / MY FIELD</small><h2>مجال دراستي — BIS</h2><p>نظم معلومات الأعمال تربط بين الإدارة والأعمال ونظم التكنولوجيا.</p></div><div class="grid">
+<div class="card"><div class="icon">⌘</div><h3>نظم المعلومات</h3><p>فهم كيفية تصميم واستخدام الأنظمة التي تدير بيانات وعمليات المؤسسات.</p></div>
+<div class="card"><div class="icon">▥</div><h3>تحليل البيانات وذكاء الأعمال</h3><p>تحويل البيانات إلى مؤشرات وتقارير تساعد على فهم الأداء ودعم القرار.</p></div>
+<div class="card"><div class="icon">✦</div><h3>البرمجة والذكاء الاصطناعي</h3><p>استكشاف البرمجة والأتمتة وتطبيقات الذكاء الاصطناعي في حل مشكلات الأعمال.</p></div>
+</div></section>
+<section id="projects"><div class="section-head"><small>03 / PROJECTS</small><h2>مشاريعي وطموحاتي</h2><p>أحوّل اللي بتعلمه إلى تطبيقات وتجارب عملية.</p></div><div class="project"><div><div class="eyebrow">MAIN PROJECT · IN DEVELOPMENT</div><h3>ARK Business Intelligence</h3><p>فكرة نظام ذكي لإدارة ومتابعة الأعمال، يجمع بين لوحات المعلومات والتحليلات وإدارة العمليات، مع قابلية إضافة مساعد ذكي. المشروع في مرحلة البناء والتطوير، والهدف تحويله تدريجيًا إلى نموذج عملي قابل للتجربة.</p><div class="tags"><span class="tag">Business Intelligence</span><span class="tag">Dashboard</span><span class="tag">Data</span><span class="tag">AI Concept</span></div></div><div class="project-mark">ARK</div></div></section>
+<section id="journey"><div class="section-head"><small>04 / THE ROAD AHEAD</small><h2>الخطوة الجاية</h2><p>رحلة واضحة، ومهارة وراء مهارة.</p></div><div class="timeline"><div class="step"><b>تأسيس قوي</b><span>إتقان أساسيات البرمجة وقواعد البيانات ومفاهيم نظم المعلومات.</span></div><div class="step"><b>تطبيق عملي</b><span>بناء مشاريع صغيرة وتعلم تحليل البيانات وتصميم لوحات المعلومات.</span></div><div class="step"><b>تطوير ARK</b><span>تحويل الفكرة إلى نظام متكامل تدريجيًا، مع اختبار وتحسين مستمر.</span></div><div class="step"><b>الاستعداد لسوق العمل</b><span>تجهيز معرض أعمال موثق وإظهار المهارات والمشاريع الفعلية.</span></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 أشرف رضا · ARK Portfolio <br>Built with ambition, learning, and code.</div></footer>
+</body></html>
